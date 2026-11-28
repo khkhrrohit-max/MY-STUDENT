@@ -52,8 +52,7 @@ sem1: [
         {name:"MATH  2025", file:"https://drive.google.com/file/d/1WdId4wEf-bW4XmWlHEfn2GOQrSN4Y7x4/view?usp=sharing"},       
         {name:"EC 2025", file:"https://drive.google.com/file/d/1IR_ZUIxpyPCuhb4edZG8vM0RD20fBhBB/view?usp=sharing"}
     ],
-
-      sem3: [
+ sem3: [
         {name:"SIGNALS AND SYSTEMS (OTHER COLLEGE)", file:"https://drive.google.com/file/d/1v3Z2yTTE0-nClLWWWgNdmNgpQTRoy5Q6/view?usp=sharing"},
         {name:"HTML Notes", file:"https://drive.google.com/file/d/10y76MAiYDOkI6Frv10R2SfLWHZbXyVDd/view?usp=drivesdk"},
          {name:"CSS Notes", file:"https://drive.google.com/file/d/1zC1ZFc47Xk9YvUPCfP87V3_iiMED9wIE/view?usp=sharing"},
@@ -62,6 +61,7 @@ sem1: [
          {name:"JS Notes 2 ", file:"https://drive.google.com/file/d/1QOUZ4z3I_rReg9rJgTwwS6oiTbiRBnns/view?usp=sharing"},
         {name:"Mongodb Notes", file:"https://drive.google.com/file/d/1H7EYNtzwGvixo-uDQkkKdVXOOp6RrnOy/view?usp=sharing"},
          {name:"PHP Notes", file:"https://drive.google.com/file/d/1NZiogDlL0KqfVuxJU3SQTrXP52qi0915/view?usp=sharing"},
+        {name:"PHP Notes 2", file:"https://drive.google.com/file/d/1qRc1iUhKS3EF9iUW4m4qm0o8GaCM44q2/view?usp=sharing"},
         {name:"COA (Sec B)", file:"https://drive.google.com/file/d/1l-Oombq5oos4xGTMzLMGNjbWq8k8tidj/view?usp=drive_link"},
          {name:"COA (Sec B) 2", file:"https://drive.google.com/file/d/172Yp-yiHPmCG7Re-xSrIC1pXmLrG97Ut/view?usp=sharing"},
          {name:"COA (Sec B) 3", file:"https://drive.google.com/file/d/1pO7MLyWDE391V0TmZHe2WcUnn1kJ0l5J/view?usp=sharing"},
