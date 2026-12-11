@@ -69,7 +69,7 @@ function showBooks() {
 
     if (!sem) return;
 
-    books[sem].forEach(book => {
+   (books[sem] || []).forEach(book => {
 
         bookList.innerHTML += `
         <div class="book">

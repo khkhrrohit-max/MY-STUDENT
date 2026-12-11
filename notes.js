@@ -52,16 +52,15 @@ sem1: [
         {name:"MATH  2025", file:"https://drive.google.com/file/d/1WdId4wEf-bW4XmWlHEfn2GOQrSN4Y7x4/view?usp=sharing"},       
         {name:"EC 2025", file:"https://drive.google.com/file/d/1IR_ZUIxpyPCuhb4edZG8vM0RD20fBhBB/view?usp=sharing"}
     ],
- sem3: [
+
+     sem3: [
         {name:"SIGNALS AND SYSTEMS (OTHER COLLEGE)", file:"https://drive.google.com/file/d/1v3Z2yTTE0-nClLWWWgNdmNgpQTRoy5Q6/view?usp=sharing"},
         {name:"HTML Notes", file:"https://drive.google.com/file/d/10y76MAiYDOkI6Frv10R2SfLWHZbXyVDd/view?usp=drivesdk"},
          {name:"CSS Notes", file:"https://drive.google.com/file/d/1zC1ZFc47Xk9YvUPCfP87V3_iiMED9wIE/view?usp=sharing"},
          {name:"XML Notes", file:"https://drive.google.com/file/d/1cfzsrAAgT7ippbg2MlJB3eBuqQK2iX3b/view?usp=sharing"},
          {name:"JS Notes", file:"https://drive.google.com/file/d/1U51w-Zk-CirpjXgZ4CuTArRWG2Gwi4FD/view?usp=sharing"},
          {name:"JS Notes 2 ", file:"https://drive.google.com/file/d/1QOUZ4z3I_rReg9rJgTwwS6oiTbiRBnns/view?usp=sharing"},
-        {name:"Mongodb Notes", file:"https://drive.google.com/file/d/1H7EYNtzwGvixo-uDQkkKdVXOOp6RrnOy/view?usp=sharing"},
          {name:"PHP Notes", file:"https://drive.google.com/file/d/1NZiogDlL0KqfVuxJU3SQTrXP52qi0915/view?usp=sharing"},
-        {name:"PHP Notes 2", file:"https://drive.google.com/file/d/1qRc1iUhKS3EF9iUW4m4qm0o8GaCM44q2/view?usp=sharing"},
         {name:"COA (Sec B)", file:"https://drive.google.com/file/d/1l-Oombq5oos4xGTMzLMGNjbWq8k8tidj/view?usp=drive_link"},
          {name:"COA (Sec B) 2", file:"https://drive.google.com/file/d/172Yp-yiHPmCG7Re-xSrIC1pXmLrG97Ut/view?usp=sharing"},
          {name:"COA (Sec B) 3", file:"https://drive.google.com/file/d/1pO7MLyWDE391V0TmZHe2WcUnn1kJ0l5J/view?usp=sharing"},
@@ -76,17 +75,14 @@ sem1: [
         {name:"SIGNALS ANS SYSTEMS 2", file:"https://drive.google.com/file/d/1VbwZ8vEjGTBkL5Lp7vhFnIrL6_mtwq4a/view?usp=drivesdk"},
         {name:"SIGNALS ANS SYSTEMS handwriting", file:"https://drive.google.com/file/d/1oHN3QmkxZxGzBx9WV7FxuAoT2XDJdhey/view?usp=drive_link"},
          {name:"SIGNALS ANS SYSTEMS handwriting 2", file:"https://drive.google.com/file/d/1BtrrsXFSmdF5LQgyXiK4fQs78IYiJ2TY/view?usp=sharing"},
-         {name:"SIGNALS ANS SYSTEMS handwriting 3", file:"https://drive.google.com/file/d/1ZkbWpkfidFpJ9B0b5LF6_E6o5G3oK524/view?usp=sharing"},
         {name:"DESIGN AND ANALYSIS OF ALGORITHMS(HANDWRITTEN)", file:"https://drive.google.com/file/d/1r426XzvlYwFG5Qh4ygrrMXTBAwH2vAMj/view?usp=drive_link"},
          {name:"DESIGN AND ANALYSIS OF ALGORITHMS(HANDWRITTEN) 2", file:"https://drive.google.com/file/d/1OynB1TCdjQ6YXERxjvBdTF0hzof-ZBZr/view?usp=sharing"},
-        {name:"DESIGN AND ANALYSIS OF ALGORITHMS 1", file:"https://drive.google.com/file/d/1piSGsq55TaRc8q_h21_5FMrhvAG66lJe/view?usp=drivesdk"},
          {name:"DESIGN AND ANALYSIS OF ALGORITHMS 2", file:"https://drive.google.com/file/d/1FEQ4clI0o9nnK2JsW9cOc1MeZ2iizJa6/view?usp=sharing"},
          {name:"DESIGN AND ANALYSIS OF ALGORITHMS 3", file:"https://drive.google.com/file/d/1A9F7_UQRIeFuoLHdqP7ifUr1_Fnci6Z-/view?usp=sharing"},
          {name:"DESIGN AND ANALYSIS OF ALGORITHMS 4", file:"https://drive.google.com/file/d/1EhvKSd4dEGF-gelEEf_Kh0Ph-PhdoBtR/view?usp=drive_link"},
         {name:"DESIGN AND ANALYSIS OF ALGORITHMS 5", file:"https://drive.google.com/file/d/1aZugJjCp2oIy6_65sxcv0dFNngYCqeN9/view?usp=sharing"},
         {name:"DESIGN AND ANALYSIS OF ALGORITHMS 6", file:"https://drive.google.com/file/d/1vhkZV4nJWhMmXDgtHD_PWzxIQmV2Klg5/view?usp=sharing"},
-         {name:"DESIGN AND ANALYSIS OF ALGORITHMS 7", file:"https://drive.google.com/file/d/1WvNaKWT8iS7WnCcd36ulRJLVIenF6L8h/view?usp=sharing"}
-        
+        {name:"DAA (teacher)", file:"https://drive.google.com/file/d/1piSGsq55TaRc8q_h21_5FMrhvAG66lJe/view?usp=drivesdk"}
     
     ],
 
@@ -123,7 +119,7 @@ function showNotes(){
 
     if(!sem) return;
 
-    notes[sem].forEach(note => {
+    (notes[sem] || []).forEach(note => {
 
         noteList.innerHTML += `
 

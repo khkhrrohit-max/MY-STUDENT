@@ -21,8 +21,29 @@
       <h2>Upload Study Resources</h2>
       <p>Upload books, notes, question papers, or calendar announcements for students.</p>
     </section>
+    <section class="upload-card" id="loginCard">
+  <h2>Admin Login</h2>
 
-    <section class="upload-card">
+  <form id="loginForm">
+    <div class="field">
+      <label for="adminEmail">Admin email</label>
+      <input id="adminEmail" type="email" required>
+    </div>
+
+    <div class="field">
+      <label for="adminPassword">Password</label>
+      <input id="adminPassword" type="password" required>
+    </div>
+<br>
+    <button class="submit-btn" type="submit">Sign In</button>
+    <p id="loginStatus" class="status" role="status"></p>
+  </form>
+</section>
+
+    <section class="upload-card hidden" id="uploadCard">
+  <button class="secondary-btn" id="logoutBtn" type="button">
+    Sign Out
+  </button>
       <form id="uploadForm">
         <div class="field">
           <label for="resourceType">Resource category</label>
@@ -71,7 +92,7 @@
         <div class="field" id="fileField">
           <label for="pdfFile">PDF file <span class="optional" id="fileOptional">(required)</span></label>
           <input id="pdfFile" type="file" accept="application/pdf,.pdf">
-          <small>Prototype limit: 2 MB per PDF. For a live website with larger files and multiple devices, connect shared cloud storage.</small>
+          <small>PDF files up to 50 MB. Files are stored online for students to access.</small>
         </div>
 
         <div id="filePreview" class="file-preview hidden"></div>
@@ -80,7 +101,7 @@
       </form>
     </section>
 
-    <section class="library-card">
+    <section class="library-card hidden" id="libraryCard">
       <div class="library-heading">
         <div>
           <h2>Recently Uploaded</h2>
@@ -91,10 +112,14 @@
       <div id="resourceList" class="resource-list"></div>
     </section>
 
-    <p class="warning"><strong>Storage note:</strong> This starter version uses browser localStorage, so resources appear only in pages opened on the same browser and website origin. Clearing browser data can remove them. Do not treat this as secure admin authentication or shared production storage.</p>
+    
   </main>
 
   <footer>© 2026 MY STUDENT · By Rohit Khokhar</footer>
-  <script src="uploading.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="uploading.js"></script>
 </body>
+
 </html>
